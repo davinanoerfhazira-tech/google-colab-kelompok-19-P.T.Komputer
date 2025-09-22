@@ -1,0 +1,1 @@
+# google-colab-kelompok-19-P.T.Komputer
